@@ -1,4 +1,4 @@
-# Fin
+# Fin.com
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,26 +64,37 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fin (fin.com) is a global cross-border payments infrastructure company that moves money internationally over stablecoin rails and direct liquidity networks instead of traditional correspondent banking, settling in minutes rather than days. Its Orchestration API lets businesses onboard individual and business customers (KYC/KYB), create beneficiaries, quote FX and fees, send transfer and batch payouts, provision multi-currency virtual accounts that convert fiat deposits to crypto (e.g. USD to USDC), and run crypto orchestration across exchanges. Founded by ex-Citadel engineers, Fin raised a $17M Series A to bring its stablecoin-powered high-value payments product to market. This profile was enriched from the public developer surface at developer.fin.com.
+Fin.com is a New York-based cross-border payments company that gives businesses one API to collect, hold, convert and pay out money, with stablecoins such as USDC on one side of every flow. It issues named virtual accounts, pays out by bank and local rails, converts stablecoins and accepts crypto payments from exchanges. Fin.com was co-founded by Nabeel Alamgir and Mustafa Dar and announced a $20 million seed round on September 15, 2026, led by Expa and Garrett Camp with participation from Coinbase Ventures. Its regulated entity is FIN.COM Payments Inc., registered with FINTRAC and the Bank of Canada. It documents an Orchestration API at developer.fin.com and a version 4 API at docs.fin.com. Fin.com is a separate company from Fin (formerly TipLink, fin.tech) and Fin (formerly Intercom, fin.ai).
 
 **Areas:** Company · Payments · Cross-Border Payments · Stablecoins · Fintech · Money Movement · Foreign Exchange · Virtual Accounts · Cryptocurrency
 
-## Fin on APIs.io
+## Fin.com on APIs.io
 
-Everything profiled for Fin is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fin/](https://apis.io/providers/fin/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Fin.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fin/](https://apis.io/providers/fin/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (21)
 
-- [Fin Authentication API](https://apis.io/apis/fin/fin-authentication-api/) — A modified OAuth 2.0 Client Credential Flow
-- [Fin Balances API](https://apis.io/apis/fin/fin-balances-api/) — Retrieve wallet balance information
-- [Fin Beneficiaries API](https://apis.io/apis/fin/fin-beneficiaries-api/) — Manage beneficiary accounts for payments and transfers
-- [Fin Catalogue API](https://apis.io/apis/fin/fin-catalogue-api/) — A set of endpoints to retrieve contextual data to assemble requests to fin.com's API
-- [Fin Crypto Orchestration API](https://apis.io/apis/fin/fin-crypto-orchestration-api/) — The Crypto Orchestration API from Fin — 3 operation(s) for crypto orchestration.
-- [Fin Customers API](https://apis.io/apis/fin/fin-customers-api/) — Customer management and document upload operations
-- [Fin Fees & FX Rates API](https://apis.io/apis/fin/fin-fees-fx-rates-api/) — Retrieve fees and foreign exchange rates
-- [Fin Transactions API](https://apis.io/apis/fin/fin-transactions-api/) — Transaction history and management for beneficiaries
-- [Fin Virtual Accounts API](https://apis.io/apis/fin/fin-virtual-accounts-api/) — Create and manage virtual accounts for USD to USDC conversions
-- [Fin Webhooks API](https://apis.io/apis/fin/fin-webhooks-api/) — The Webhooks API from Fin — 0 operation(s) for webhooks.
+- [Fin.com Authentication API (Orchestration)](https://apis.io/apis/fin/fin-authentication-api/) — Issue and refresh the bearer tokens the Orchestration API uses, from a client_id and client_secret.
+- [Fin.com Balances API (Orchestration)](https://apis.io/apis/fin/fin-balances-api/) — Retrieve wallet balance information
+- [Fin.com Beneficiaries API (v4)](https://apis.io/apis/fin/fin-beneficiaries-api/) — Where a customer's money can be sent: a bank account or a USDC wallet.
+- [Fin.com Catalogue API (Orchestration)](https://apis.io/apis/fin/fin-catalogue-api/) — Reference data for building requests to the Orchestration API: countries, subdivisions, occupations, purposes and sources of funds.
+- [Fin.com Customers API (v4)](https://apis.io/apis/fin/fin-customers-api/) — The people and businesses an organisation serves: adding them, their verification links, their statuses, Start again and Delete.
+- [Fin.com Transactions API (Orchestration)](https://apis.io/apis/fin/fin-transactions-api/) — Transaction history and management for beneficiaries
+- [Fin.com Virtual Accounts API (Orchestration)](https://apis.io/apis/fin/fin-virtual-accounts-api/) — Create and manage virtual accounts for USD to USDC conversions
+- [Fin.com Webhooks API (Orchestration)](https://apis.io/apis/fin/fin-webhooks-api/) — Webhook events the Orchestration API sends for customers, beneficiaries, virtual accounts, transactions, batches and crypto payments.
+- [Fin.com Accounts API (v4)](https://apis.io/apis/fin/fin-accounts-api/) — Customers' accounts, each in one currency.
+- [Fin.com Audit log API (v4)](https://apis.io/apis/fin/fin-audit-log-api/) — What was done in this environment, by whom and when.
+- [Fin.com Crypto Orchestration API](https://apis.io/apis/fin/fin-crypto-orchestration-api/) — Accept crypto deposits from exchange and external wallets and settle them to a destination wallet
+- [Fin.com Events API (v4)](https://apis.io/apis/fin/fin-events-api/) — Every event in the environment from the last 30 days, with each delivery of it.
+- [Fin.com Fees & FX Rates API (Orchestration)](https://apis.io/apis/fin/fin-fees-fx-rates-api/) — Retrieve fees and foreign exchange rates
+- [Fin.com Funding wallets and withdrawals API (v4)](https://apis.io/apis/fin/fin-funding-wallets-and-withdrawals-api/) — The organisation's own wallets elsewhere, and withdrawing its USDC to them.
+- [Fin.com Organisation API (v4)](https://apis.io/apis/fin/fin-organisation-api/) — The organisation a key belongs to, and what it can use in the key's environment.
+- [Fin.com Requests for information API (v4)](https://apis.io/apis/fin/fin-requests-for-information-api/) — What Fin has asked a customer for, and whether they've answered.
+- [Fin.com Sandbox money API (v4)](https://apis.io/apis/fin/fin-sandbox-money-api/) — Pretend deposits, and choosing how a transfer ends. Sandbox only.
+- [Fin.com Transfers API (v4)](https://apis.io/apis/fin/fin-transfers-api/) — Money arriving, sent and moved, and how each transfer ended.
+- [Fin.com USDC wallets and balances API (v4)](https://apis.io/apis/fin/fin-usdc-wallets-and-balances-api/) — The organisation's USDC wallet, its own balance and each customer's, and customers' deposit wallets.
+- [Fin.com Verification API (v4)](https://apis.io/apis/fin/fin-verification-api/) — Sending a customer's verification from your own app: their details, answers, documents, selfie and people, and submit with their consent.
+- [Fin.com Webhook endpoints API (v4)](https://apis.io/apis/fin/fin-webhook-endpoints-api/) — Where Fin sends an environment's events: adding, changing, pausing and deleting endpoints, and sending to one by hand.
 
 ### Published properties
 
@@ -105,7 +116,39 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Fin Agentic Access](https://apis.io/agentic-access/fin/fin-agentic-access/)
+- [Fin.com Agentic Access](https://apis.io/agentic-access/fin/fin-agentic-access/)
+
+#### JSON Schema (21)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/fin/fin-account/)
+- [AccountList](https://apis.io/schemas/fin/fin-account-list/)
+- [AttachDocumentsToBusinessCustomerV2Input](https://apis.io/schemas/fin/fin-attach-documents-to-business-customer-v2-input/)
+- [Beneficiary](https://apis.io/schemas/fin/fin-beneficiary/)
+- [BeneficiaryList](https://apis.io/schemas/fin/fin-beneficiary-list/)
+- [Business](https://apis.io/schemas/fin/fin-business-customer-detail-v2/)
+- [CreateBusinessCustomerV2Input](https://apis.io/schemas/fin/fin-create-business-customer-v2-input/)
+- [CreateIndividualCustomerV2Input](https://apis.io/schemas/fin/fin-create-individual-customer-v2-input/)
+- [Customer](https://apis.io/schemas/fin/fin-customer/)
+- [CustomerList](https://apis.io/schemas/fin/fin-customer-list/)
+- [Event](https://apis.io/schemas/fin/fin-event/)
+- [EventList](https://apis.io/schemas/fin/fin-event-list/)
+- [Individual](https://apis.io/schemas/fin/fin-individual-customer-detail-v2/)
+- [Pagination](https://apis.io/schemas/fin/fin-pagination/)
+- [RequiredDocumentGroup](https://apis.io/schemas/fin/fin-required-document-group/)
+- [TokenResponse](https://apis.io/schemas/fin/fin-token-response/)
+- [Transfer](https://apis.io/schemas/fin/fin-transfer/)
+- [TransferList](https://apis.io/schemas/fin/fin-transfer-list/)
+- [VirtualAccountV3](https://apis.io/schemas/fin/fin-virtual-account-v3/)
+- [WebhookEndpoint](https://apis.io/schemas/fin/fin-webhook-endpoint/)
+- [WebhookEndpointList](https://apis.io/schemas/fin/fin-webhook-endpoint-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fin Context](https://apis.io/jsonld/fin/fin-context/)
 
 #### Collections (9)
 
@@ -125,40 +168,69 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Fin Openapi Overlay](https://apis.io/overlays/fin/fin-openapi-overlay/)
+- [Fin.com Openapi Overlay](https://apis.io/overlays/fin/fin-openapi-overlay/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fin.com API Rules](https://apis.io/rules/fin/fin-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fin Authentication](https://apis.io/security/fin/fin-authentication/)
-- [Fin Domain Security](https://apis.io/security/fin/fin-domain-security/)
+- [Fin.com Authentication](https://apis.io/security/fin/fin-authentication/)
+- [Fin.com Domain Security](https://apis.io/security/fin/fin-domain-security/)
+- [Fin.com Vulnerability Disclosure](https://apis.io/security/fin/fin-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Fin.com Scopes](https://apis.io/scopes/fin/fin-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Fin.com Plans Pricing](https://apis.io/plans/fin/fin-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Fin.com Rate Limits](https://apis.io/rate-limits/fin/fin-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.fin.com)
-- [Documentation](https://developer.fin.com/)
-- [Getting started](https://developer.fin.com/index)
-- [API reference](https://developer.fin.com/api-reference)
-- [Blog](https://www.fin.com/stories)
+- [Documentation](https://docs.fin.com/)
+- [Getting started](https://docs.fin.com/get-started/quickstart)
+- [API reference](https://docs.fin.com/reference)
+- [Support](https://docs.fin.com/get-started/get-help)
+- [Blog](https://www.fin.com/blog)
+- [Security](https://docs.fin.com/get-started/security)
+- [Terms of service](https://legal.fin.com/account-terms)
+- [Privacy policy](https://legal.fin.com/privacy-policy)
 - [Status](https://fin.instatus.com)
 
 ## API Evangelist rating
 
-**Kin Score 38.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 56.7 |
-| Contract governance | 4.5 |
-| Operational transparency | 31.6 |
+| Contract quality | 62.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 66.1 |
 | Access clarity | 0.0 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 34.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,21 +240,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fin/](https://apis.io/providers/fin/).
 
@@ -190,7 +269,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fin: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fin.com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
